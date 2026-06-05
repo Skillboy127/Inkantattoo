@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="INK AN TATTOO STUDIO — custom tattoos crafted with precision. Fine line, blackwork, traditional, and cover-ups by award-winning artists.">
+  <title>INK AN TATTOO STUDIO | Custom Ink, Crafted for Life</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="preload" href="logo.png" as="image">
+</head>
+<body>
+
+  <header class="header" id="header">
+    <nav class="nav container">
+      <a href="#home" class="nav__logo">
+        <img src="logo.png" alt="INK AN TATTOO STUDIO Logo" class="nav__logo-img" fetchpriority="high">
+        <span class="nav__logo-text">INK AN TATTOO</span>
+      </a>
+
+      <button class="nav__toggle" id="navToggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="navMenu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <ul class="nav__menu" id="navMenu">
+        <li><a href="#home" class="nav__link active" data-section="home">Home</a></li>
+        <li><a href="#services" class="nav__link" data-section="services">Services</a></li>
+        <li><a href="#gallery" class="nav__link" data-section="gallery">Gallery</a></li>
+        <li><a href="#about" class="nav__link" data-section="about">About</a></li>
+        <li><a href="#contact" class="nav__link" data-section="contact">Contact</a></li>
+        <li class="nav__cta-mobile">
+          <a href="https://wa.me/917558571226?text=Hi%2C%20I%27d%20like%20to%20book%20a%20tattoo%20session!" target="_blank" rel="noopener noreferrer" class="btn btn--primary btn--sm">Book a Session</a>
+        </li>
+      </ul>
+
+      <a href="https://wa.me/917558571226?text=Hi%2C%20I%27d%20like%20to%20book%20a%20tattoo%20session!" target="_blank" rel="noopener noreferrer" class="btn btn--primary btn--sm nav__cta-desktop">Book a Session</a>
+    </nav>
+
+    <div class="nav__overlay" id="navOverlay" aria-hidden="true"></div>
+  </header>
+
+  <main>
+
+    <section class="hero" id="home">
+      <div class="hero__bg">
+        <div class="hero__gradient"></div>
+        <div class="hero__texture" aria-hidden="true"></div>
+      </div>
+      <div class="container hero__content">
+        <div class="hero__text fade-in">
+          <p class="hero__eyebrow">Est. 2014 · Pune</p>
+          <h1 class="hero__title">Ink that tells<br><em>your story.</em></h1>
+          <p class="hero__subtitle">Custom tattoos designed from scratch — made to last a lifetime, built to mean something.</p>
+          <div class="hero__actions">
+            <a href="https://wa.me/917558571226?text=Hi%2C%20I%27d%20like%20to%20book%20a%20tattoo%20session!" target="_blank" rel="noopener noreferrer" class="btn btn--primary btn--lg">Book a Session</a>
+            <a href="#services" class="btn btn--ghost btn--lg">Our Work</a>
+          </div>
+          <div class="hero__trust">
+            <div class="hero__trust-item">
+              <span class="hero__trust-number">10+</span>
+              <span class="hero__trust-label">Years</span>
+            </div>
+            <div class="hero__trust-item">
+              <span class="hero__trust-number">3K+</span>
+              <span class="hero__trust-label">Pieces</span>
+            </div>
+            <div class="hero__trust-item">
+              <span class="hero__trust-number">5.0</span>
+              <span class="hero__trust-label">Rating</span>
+            </div>
+          </div>
+        </div>
+        <div class="hero__visual fade-in fade-in--delay">
+          <img src="group.jpeg" alt="Ink An Tattoo Studio Group Photo" style="width: 100%; height: auto; aspect-ratio: 4/5; object-fit: cover; object-position: center 20%; border-radius: var(--radius-lg); box-shadow: var(--shadow-lg); background: var(--black-card);">
+        </div>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top: 0; margin-top: -3rem; position: relative; z-index: 10;">
+      <div class="container">
+        <div class="hero__card reviews-container">
+          <div class="reviews-slides" id="reviewsSlides">
+            <div class="review-slide active">
+              <div class="review-card">
+                <div class="review-card__top">
+                  <div class="review-card__stars" aria-label="5 out of 5 stars">
+                    <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+                  </div>
+                  <span class="review-card__source">Google Review</span>
+                </div>
+                <p class="review-card__text">"If you are looking for an exceptional, hygienic, and highly professional tattoo experience in Pune, look no further than Ink AN Tattoo Studio. The artists here are incredibly talented and true professionals. They took my initial concept, spent time refining it, and turned it into a breathtaking piece of art that completely exceeded my expectations."</p>
+                <div class="review-card__author">
+                  <div class="review-card__avatar" aria-hidden="true">N</div>
+                  <div>
+                    <p class="review-card__name">Nandini</p>
+                    <p class="review-card__meta">Verified · Google Maps</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="review-slide">
+              <div class="review-card">
+                <div class="review-card__top">
+                  <div class="review-card__stars" aria-label="5 out of 5 stars">
+                    <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+                  </div>
+                  <span class="review-card__source">Google Review</span>
+                </div>
+                <p class="review-card__text">"The tattoo artists here are incredibly talented, patient, and creative. They took the time to understand my vision, refined the concept, and turned it into a breathtaking piece of art. The line work and shading finishing are top-notch."</p>
+                <div class="review-card__author">
+                  <div class="review-card__avatar" aria-hidden="true">P</div>
+                  <div>
+                    <p class="review-card__name">Prince Waghela</p>
+                    <p class="review-card__meta">Verified · Google Maps</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="review-slide">
+              <div class="review-card">
+                <div class="review-card__top">
+                  <div class="review-card__stars" aria-label="5 out of 5 stars">
+                    <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+                  </div>
+                  <span class="review-card__source">Google Review</span>
+                </div>
+                <p class="review-card__text">"Absolutely love my new tattoo by Akash Kanjiya! He was really professional and the work is stunning. The tattoo is done with detailing and finishing is perfect. I couldn't be happier with how it turned out… He explained after care as well. Reasonable rates and highly recommended."</p>
+                <div class="review-card__author">
+                  <div class="review-card__avatar" aria-hidden="true">D</div>
+                  <div>
+                    <p class="review-card__name">Dhanashree</p>
+                    <p class="review-card__meta">Verified · Google Maps</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <div class="reviews-controls">
+            <div class="reviews-dots" id="reviewsDots"></div>
+          </div>
+
+          <div class="reviews-footer">
+            <div class="review-card__aggregate">
+              <span class="review-card__score">5.0</span>
+              <div>
+                <div class="review-card__stars review-card__stars--sm" aria-label="5 stars">
+                  <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+                </div>
+                <p class="review-card__count">Based on 109 Google reviews</p>
+              </div>
+            </div>
+            <a href="https://www.google.com/maps/search/INK+AN+TATTOO+STUDIO+Pune" target="_blank" rel="noopener noreferrer" class="reviews-more-link">See more reviews &rarr;</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section services" id="services">
+      <div class="container">
+        <div class="section__header fade-in">
+          <p class="section__eyebrow">Services</p>
+          <h2 class="section__title">What we do</h2>
+          <p class="section__desc section__desc--desktop">Every style, every scale — executed with the same obsessive attention to detail.</p>
+        </div>
+
+        <div class="services__grid">
+          <article class="service-card fade-in">
+            <div class="service-card__head">
+              <span class="service-card__num" aria-hidden="true">01</span>
+              <h3 class="service-card__title">Custom Design</h3>
+            </div>
+            <p class="service-card__desc">Original artwork drawn exclusively for you — no flash sheets, no repeats.</p>
+            <span class="service-card__tag">Signature</span>
+          </article>
+
+          <article class="service-card fade-in fade-in--delay">
+            <div class="service-card__head">
+              <span class="service-card__num" aria-hidden="true">02</span>
+              <h3 class="service-card__title">Fine Line</h3>
+            </div>
+            <p class="service-card__desc">Delicate, single-needle precision for intricate portraits, botanicals, and geometry.</p>
+            <span class="service-card__tag">Specialist</span>
+          </article>
+
+          <article class="service-card fade-in fade-in--delay-2">
+            <div class="service-card__head">
+              <span class="service-card__num" aria-hidden="true">03</span>
+              <h3 class="service-card__title">Blackwork</h3>
+            </div>
+            <p class="service-card__desc">Bold, graphic, and fearless — from dotwork mandalas to solid tribal forms.</p>
+            <span class="service-card__tag">Specialty</span>
+          </article>
+
+          <article class="service-card fade-in">
+            <div class="service-card__head">
+              <span class="service-card__num" aria-hidden="true">04</span>
+              <h3 class="service-card__title">Traditional</h3>
+            </div>
+            <p class="service-card__desc">Classic American and Japanese styles with thick lines, rich colour, and timeless composition.</p>
+            <span class="service-card__tag">Classic</span>
+          </article>
+
+          <article class="service-card fade-in fade-in--delay">
+            <div class="service-card__head">
+              <span class="service-card__num" aria-hidden="true">05</span>
+              <h3 class="service-card__title">Cover-Ups</h3>
+            </div>
+            <p class="service-card__desc">Transform unwanted ink into something you'll love — creative solutions, flawless results.</p>
+            <span class="service-card__tag">Rework</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section gallery" id="gallery">
+      <div class="container">
+        <div class="section__header fade-in">
+          <p class="section__eyebrow">Portfolio</p>
+          <h2 class="section__title">Previous works</h2>
+          <p class="section__desc section__desc--desktop">A selection of custom pieces — each one designed and executed in-studio.</p>
+        </div>
+
+        <div class="gallery__grid">
+          <div class="gallery__item gallery__item--tall fade-in">
+            <img src="gallery1.png" alt="Fingerprint heart tattoo" loading="lazy">
+          </div>
+          <div class="gallery__item fade-in fade-in--delay">
+            <img src="gallery2.png" alt="Eagle with geometric compass tattoo" loading="lazy">
+          </div>
+          <div class="gallery__item fade-in fade-in--delay-2">
+            <img src="gallery3.jpeg" alt="Tattoo session" loading="lazy">
+          </div>
+          <div class="gallery__item fade-in">
+            <img src="gallery4.png" alt="Shiva Parvati portrait tattoo" loading="lazy">
+          </div>
+          <div class="gallery__item gallery__item--wide fade-in fade-in--delay">
+            <img src="gallery5.jpeg" alt="Custom tattoo piece" loading="lazy">
+          </div>
+          <div class="gallery__item fade-in fade-in--delay-2">
+            <img src="gallery6.jpeg" alt="Geometric mountain and wave tattoo" loading="lazy">
+          </div>
+          <div class="gallery__item fade-in">
+            <img src="gallery7.jpeg" alt="Custom tattoo design" loading="lazy">
+          </div>
+          <div class="gallery__item fade-in fade-in--delay">
+            <img src="gallery8.jpeg" alt="Tattoo session" loading="lazy">
+          </div>
+          <div class="gallery__item fade-in fade-in--delay-2">
+            <img src="gallery9.jpeg" alt="Finished tattoo piece" loading="lazy">
+          </div>
+	  <div class="gallery__item fade-in fade-in--delay-2">
+            <img src="gallery10.jpeg" alt="Finished tattoo piece" loading="lazy">
+          </div>
+          <div class="gallery__item fade-in">
+            <img src="gallery11.png" alt="Balance tattoo with feathers" loading="lazy">
+          </div>
+          <div class="gallery__item fade-in fade-in--delay">
+            <img src="gallery12.png" alt="Broken clock and compass tattoo sleeve" loading="lazy">
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <section class="section about" id="about">
+      <div class="container about__grid">
+        <div class="about__visual fade-in">
+          <div class="about__image-frame">
+            <div class="about__image-placeholder" id="aboutSlider">
+              <img src="Akashpfp.jpeg" class="about-slide active" alt="Akash Kanjiya at work">
+              <img src="pfp2.jpeg" class="about-slide" alt="Tattoo artist setup">
+              <img src="pfp3.jpeg" class="about-slide" alt="Tattoo studio environment">
+            </div>
+            <div class="about__badge">
+              <span class="about__badge-number">8+ yrs</span>
+              <span class="about__badge-text">Master Artist</span>
+            </div>
+          </div>
+        </div>
+        <div class="about__content fade-in fade-in--delay">
+          <p class="section__eyebrow">About</p>
+          <h2 class="section__title">Akash Kanjiya</h2>
+          <p class="about__credential">Head Artist · 8+ years · Pune </p>
+          <p class="about__text">Akash Kanjiya founded INK AN TATTOO STUDIO on one belief: every person deserves a tattoo that is entirely their own. With years of experience, he brings a meticulous eye for detail and a deeply personal approach to every piece he creates.</p>
+          <p class="about__text">Akash's work spans fine line, blackwork, portraiture, and custom illustration. Always refined until it's exactly right before the needle ever touches skin. No flash sheets, no repeats.</p>
+          <p class="about__text about__text--desktop">INK AN TATTOO STUDIO is the best private, appointment-only studio in Pune — calm, focused, and built entirely around your experience.</p>
+          <ul class="about__features">
+            <li>Specialist in fine line, blackwork & custom illustration</li>
+            <li>Hospital-grade sterilisation, single-use needles</li>
+            <li>Full aftercare & healing</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact" id="contact">
+      <div class="container">
+        <div class="section__header fade-in">
+          <p class="section__eyebrow">Contact</p>
+          <h2 class="section__title">Book a session</h2>
+          <p class="section__desc section__desc--desktop">DM us on Instagram or message on WhatsApp — consultations are always free.</p>
+        </div>
+
+        <div class="contact__grid">
+          <div class="contact__info fade-in">
+            <div class="contact__panel">
+              <div class="contact__row">
+                <span class="contact__label">Address</span>
+                <p class="contact__value">Fergusson College Rd, near Rupali Hotel<br>Ganeshwadi, Shivajinagar, Pune 411004</p>
+              </div>
+              <div class="contact__row">
+                <span class="contact__label">Phone / WhatsApp</span>
+                <p class="contact__value"><a href="tel:+91917558571226">+91 7558571226</a></p>
+              </div>
+              <div class="contact__row">
+                <span class="contact__label">Instagram</span>
+                <p class="contact__value"><a href="https://www.instagram.com/ink_an_tattoos?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" target="_blank" rel="noopener noreferrer">@ink_an_tattoos</a></p>
+              </div>
+              <div class="contact__row">
+                <span class="contact__label">Hours</span>
+                <p class="contact__value">
+                  Mon – Sun · 11 AM – 10 PM<br>
+                </p>
+              </div>
+            </div>
+            <a href="https://wa.me/917558571226?text=Hi%2C%20I%27d%20like%20to%20book%20a%20tattoo%20session!" target="_blank" rel="noopener noreferrer" class="btn btn--primary btn--lg contact__btn">Book a Session</a>
+          </div>
+
+          <div class="contact__map fade-in fade-in--delay">
+            <div class="contact__map-placeholder">
+              <iframe
+                title="INK AN TATTOO STUDIO location on Google Maps"
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3783.0!2d73.8408771!3d18.519037!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bc2bf60c376a967:0xa065b8b610e5e441!2sINK+AN+TATTOO+STUDIO!5e0!3m2!1sen!2sin!4v1"
+                width="100%"
+                height="100%"
+                style="border:0;"
+                allowfullscreen=""
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade">
+              </iframe>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <div style="display: flex; align-items: center; gap: 1rem; margin-bottom: 0.5rem;">
+          <img src="logo.png" alt="INK AN TATTOO STUDIO Logo" style="height: 54px; width: auto; border-radius: 6px;">
+          <span class="footer__logo" style="margin-bottom: 0;">INK AN TATTOO STUDIO</span>
+        </div>
+        <p class="footer__tagline">Custom ink. No compromises.</p>
+        <p class="footer__seo" style="font-size: 0.75rem; color: var(--gray-600); max-width: 400px; margin-top: 1rem; line-height: 1.6;">
+          Looking for a "tattoo studio near me"? Recognized as the best tattoo studio in Pune, INK AN TATTOO provides exceptional custom tattoos near me. Specializing in fine line, traditional, and blackwork tattoos. Experience top-notch hygiene, professional artists, and award-winning masterpieces in Shivajinagar (FC Road), Pune. Best tattoo studio in FC road.
+        </p>
+      </div>
+      <div class="footer__bottom" style="display: flex; flex-direction: column; gap: 0.5rem; align-items: flex-end;">
+        <a href="https://www.instagram.com/ink_an_tattoos?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" target="_blank" rel="noopener noreferrer" style="display: inline-flex; align-items: center; gap: 0.5rem; font-size: 0.8125rem; color: var(--gold); text-transform: uppercase; letter-spacing: 0.05em; font-weight: 500;">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+          Follow Us
+        </a>
+        <p class="footer__copy">&copy; 2026 INK AN TATTOO STUDIO</p>
+      </div>
+    </div>
+  </footer>
+
+  <a
+    href="https://wa.me/917558571226"
+    class="whatsapp-btn"
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Chat with us on WhatsApp"
+  >
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="26" height="26" fill="#ffffff" aria-hidden="true">
+      <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+    </svg>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
